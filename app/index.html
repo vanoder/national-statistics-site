@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="StatVerania — the official statistics portal of the Republic of Verania: population, economy, labour, education and health series, 2004–2025.">
+<title>StatVerania — National Statistics of the Republic of Verania</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5c7a'/%3E%3Cpath d='M7 22l5-7 4 4 6-9' stroke='%23f2b544' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+      <rect width="32" height="32" rx="7" fill="#1d5c7a"/>
+      <path d="M7 22l5-7 4 4 6-9" stroke="#f2b544" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="15" r="1.6" fill="#f2b544"/><circle cx="16" cy="19" r="1.6" fill="#f2b544"/><circle cx="22" cy="10" r="1.6" fill="#f2b544"/>
+    </svg>
+    <span class="brand-text">Stat<em>Verania</em><small>National Statistics Office</small></span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="home">Overview</a>
+    <a href="#/population" data-nav="population">Population</a>
+    <a href="#/economy" data-nav="economy">Economy</a>
+    <a href="#/labor" data-nav="labor">Labour</a>
+    <a href="#/education" data-nav="education">Education &amp; Health</a>
+    <a href="#/regions" data-nav="regions">Regions</a>
+    <a href="#/explorer" data-nav="explorer">Explorer</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+  <nav class="bottom-tabs" aria-label="Sections (mobile)">
+    <a href="#/" data-nav="home">Overview</a>
+    <a href="#/population" data-nav="population">Population</a>
+    <a href="#/economy" data-nav="economy">Economy</a>
+    <a href="#/labor" data-nav="labor">Labour</a>
+    <a href="#/education" data-nav="education">Educ.</a>
+    <a href="#/regions" data-nav="regions">Regions</a>
+    <a href="#/explorer" data-nav="explorer">Explorer</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+</header>
+
+<main id="app" class="fade-in"></main>
+
+<footer class="site-footer">
+  <div class="footer-left">
+    <strong>StatVerania</strong> · Office for National Accounting, Republic of Verania<br>
+    Data vintage December 2025 · Site edition 4.2 · <span id="last-updated">Last updated 27 November 2026</span>
+  </div>
+  <div class="footer-right">
+    <button class="linkbtn" id="method-open">Methodology</button> ·
+    <button class="linkbtn" id="prefs-clear">Clear saved preferences</button> ·
+    <a href="#/about">About</a> · <span id="year-stamp"></span>
+  </div>
+</footer>
+
+<dialog id="method-modal" class="method-modal">
+  <h2>Methodology summary</h2>
+  <p><strong>National accounts.</strong> GDP in chained-volume terms, 2020 reference year, compiled under the 2010 Verania System of National Accounts. Regional GDP sums exactly to the national total.</p>
+  <p><strong>Prices.</strong> CPI rebased to December 2020 = 100. Annual inflation is the year-over-year index ratio; monthly detail for 2024–2025 closes on the annual index values.</p>
+  <p><strong>Labour.</strong> Quarterly Labour Force Survey of 28,000 households; annual rates are the four-quarter average. Imports equal exports minus the trade balance, so trade tables reconcile by construction.</p>
+  <p><strong>Population.</strong> 2021 census base rolled forward with vital events and migration; the age pyramid sums to the published total of 49,930 thousand.</p>
+  <p><strong>Rounding.</strong> Shares are rounded to one decimal; totals may differ from 100% by at most 0.1 point — rounding, never missing data.</p>
+  <button class="btn" id="method-close">Close</button>
+</dialog>
+</body>
+</html>
